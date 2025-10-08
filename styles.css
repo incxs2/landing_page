@@ -29,6 +29,7 @@ ul {
     background-color: #1F2937;
     color: white;
     font-size: 18px;
+    flex: 1;
 }
 
 .logo {
@@ -40,27 +41,36 @@ ul {
 .intro {
     background-color: #1F2937;
     color: white;
+    padding: 100px 0;
+    flex 1;
+}
+
+.intro-inner {
+    max-width: 1100px;
     display:flex;
-    justify-content: space-around;
-    align-items: center;
-    flex-grow: 0;
-    height: 500px;
-    padding: 0 10%;
+    justify-content: space-between;
+    margin: 0 auto;
+    gap: 2em;
 }
 
 .left {
     display: flex;
     flex-direction: column;
     justify-content:center;
-    height: 200px;
-    width: 500px;
+    flex: 1;
     font-size: 18px;
 }
 
-.imgcontainer img {
+.imgcontainer {
     text-align: center;
-    width: 400px;
-    height: 200px;
+    height: 100%;
+    flex: 1;
+}
+
+.imgcontainer img {
+    width: 100%;
+    max-width: 100%;
+    height: auto
 }
 
 h1 {
@@ -73,16 +83,12 @@ h1 {
 }
 
 button {
-    padding: 0;
     border: none;
-    background: #3882f6;
-}
-
-#btn1 {
     width: 100px;
     border-radius: 8px;
     color: white;
     padding: 8px;
+    background: #3882f6;
 }
 
 .cards {
@@ -131,4 +137,50 @@ h2 {
     font-weight: bold;
     font-size: 16px;
     margin: 8px;
+}
+
+.bluecard-space {
+    display:flex;
+    justify-content: center;
+    padding: 100px;
+}
+
+.bluecard-text {
+    display:flex;
+    flex-direction: column;
+}
+
+.bluecard {
+    display: flex;
+    background-color: #3882f6;
+    color:white;
+    max-width: 700px;
+    flex: 1;
+    padding: 30px 80px;
+    border-radius: 10px;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+h3, p {
+    margin: 0
+}
+
+.btncontainer {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#button2 {
+    border-color: #E5E7EB;
+    border: 1px solid #E5E7EB;
+    flex: 1 0 1;
+}
+
+.footer {
+    text-align: center;
+    padding: 50px;
+    background-color: #1F2937;
+    color: #E5E7EB;
 }
